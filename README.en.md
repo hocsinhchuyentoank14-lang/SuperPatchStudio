@@ -10,7 +10,7 @@
 
   <p>
     <a href="https://github.com/hocsinhchuyentoank14-lang/SuperPatchStudio/releases/latest">
-      <img src="https://img.shields.io/badge/Version-v2.0.10-1877F2?style=flat-square&logo=android&logoColor=white" alt="Version v2.0.10" />
+      <img src="https://img.shields.io/badge/Version-v2.0.11-1877F2?style=flat-square&logo=android&logoColor=white" alt="Version v2.0.11" />
     </a>
     <img src="https://img.shields.io/badge/Android-8.0%2B_(API_26%2B)-22C55E?style=flat-square" alt="Android 8.0+" />
     <img src="https://img.shields.io/badge/UI-Kotlin_%2B_Jetpack_Compose-7C3AED?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin + Jetpack Compose" />
@@ -22,7 +22,7 @@
 
   <p>
     <a href="https://github.com/hocsinhchuyentoank14-lang/SuperPatchStudio/releases/latest">
-      <img src="https://img.shields.io/badge/⬇️_DOWNLOAD_OFFICIAL_v2.0.10_APK-1877F2?style=for-the-badge" alt="Download SuperPatch Studio v2.0.10 APK" />
+      <img src="https://img.shields.io/badge/⬇️_DOWNLOAD_OFFICIAL_v2.0.11_APK-1877F2?style=for-the-badge" alt="Download SuperPatch Studio v2.0.11 APK" />
     </a>
   </p>
 
@@ -32,12 +32,13 @@
 
 ---
 
-## ✨ What's New in v2.0.10
+## ✨ What's New in v2.0.11
 
 > [!IMPORTANT]
-> **Dynamic Version Adaptation &amp; Universal Hardware Keyboard Enter-to-Send:**
-> - **Dynamic DEX Scanning ON by default (`forceDynamicDexScan = true`)** across all 4 apps — resolves obfuscated bytecode structures dynamically so newer app releases work seamlessly without brittle hardcoded maps.
-> - **Multi-Layer Hardware Keyboard Enter-to-Send** — engineered to work reliably with **Gboard**, **Laban Key**, **Samsung Keyboard**, and **ColorOS Keyboard** even when an on-screen mini IME bar is visible; **`Shift + Enter`** preserves newlines and Post Composer, Comments, Share Sheet, and Search bars remain safely excluded.
+> **Hardened Multi-Tier Dynamic DEX Scanners &amp; Soft-Degradation Resilience (All 4 Apps):**
+> - **Built for Newer 35+ DEX Meta Releases**: Multi-tier scored fallback discovery and stricter false-positive rejection keep patching reliable across version updates and config rotations.
+> - **Graceful Soft-Degradation**: Optional secondary hooks safely skip with clear warnings instead of aborting the entire patch across **Facebook**, **Messenger**, **Instagram**, and **Threads**.
+> - **Dynamic DEX Scanning ON by default &amp; Multi-Layer Hardware Enter-to-Send** across **Gboard**, **Laban Key**, **Samsung Keyboard**, and **ColorOS Keyboard** (**`Shift + Enter`** for newlines).
 
 ---
 
@@ -109,19 +110,19 @@ flowchart LR
 
 ---
 
-## 📥 Download &amp; Quick Start (v2.0.10)
+## 📥 Download &amp; Quick Start (v2.0.11)
 
 ### Step 1 — Download Official Release
-Download **`SuperPatchStudio_v2.0.10.apk`** directly from GitHub Releases:
+Download **`SuperPatchStudio_v2.0.11.apk`** directly from GitHub Releases:
 
-👉 **[GitHub Releases — SuperPatch Studio v2.0.10](https://github.com/hocsinhchuyentoank14-lang/SuperPatchStudio/releases/latest)**
+👉 **[GitHub Releases — SuperPatch Studio v2.0.11](https://github.com/hocsinhchuyentoank14-lang/SuperPatchStudio/releases/latest)**
 
 Verify integrity with **SHA-256**:
 
 ```bash
-sha256sum -c SuperPatchStudio_v2.0.10.apk.sha256
+sha256sum -c SuperPatchStudio_v2.0.11.apk.sha256
 # Expected digest:
-# 0fe32c2748391d3c4ed1f2755df7050ed980286cab7c28324ec744f6cbf04036  SuperPatchStudio_v2.0.10.apk
+# 20530afc51e90a5dcbf7f8b8bf34d7e830e8ee80ff2fdcb6c618aac2ef7e4d3b  SuperPatchStudio_v2.0.11.apk
 ```
 
 ### Step 2 — Patch in 4 Simple Steps
@@ -144,7 +145,7 @@ SuperPatchStudio/
 ├── docs/
 │   ├── ARCHITECTURE.md                 # High-level conceptual architecture & UX specs
 │   └── images/                         # Showcase visuals & SVG vector brand mark
-├── presets/                            # Official v2.0.10 JSON presets for 4 apps
+├── presets/                            # Official v2.0.11 JSON presets for 4 apps
 │   ├── facebook_tablet_optimal.json
 │   ├── messenger_two_pane.json
 │   ├── instagram_large_screen.json
@@ -168,7 +169,7 @@ SuperPatchStudio/
 python3 tools/apk_inspector.py path/to/app_bundle.xapk
 
 # Output JSON for scripts/CI
-python3 tools/apk_inspector.py --json SuperPatchStudio_v2.0.10.apk
+python3 tools/apk_inspector.py --json SuperPatchStudio_v2.0.11.apk
 
 # Validate all preset JSON configs under presets/
 python3 tools/apk_inspector.py --validate-presets presets/
