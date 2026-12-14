@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "2.0.10",
+  "targetApp": "messenger",
+  "packageName": "com.facebook.orca",
+  "preset": "tablet_optimal",
+  "deviceProfile": "tabs10u",
+  "installMode": "STANDALONE_APK",
+  "forceDynamicDexScan": true,
+  "twoPane": {
+    "enableTwoPane": true,
+    "breakpointDp": 720,
+    "leftPanePercent": 35,
+    "minLeftPaneDp": 320,
+    "maxLeftPaneDp": 420,
+    "highlightActiveThread": true
+  },
+  "display": {
+    "customDpi": 0,
+    "fontScalePercent": 100,
+    "unlockPortraitRotation": true,
+    "smartSplitPaneImeInset": true
+  },
+  "input": {
+    "hardwareEnterToSend": true,
+    "shiftEnterNewline": true,
+    "imeCompatibilityMode": "multi-layer-pre-ime-and-commit-text"
+  }
+}

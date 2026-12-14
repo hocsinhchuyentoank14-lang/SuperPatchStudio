@@ -1,0 +1,37 @@
+{
+  "schemaVersion": "2.0.10",
+  "targetApp": "facebook",
+  "packageName": "com.facebook.katana",
+  "preset": "tablet_optimal",
+  "deviceProfile": "tabs10u",
+  "installMode": "STANDALONE_APK",
+  "forceDynamicDexScan": true,
+  "layout": {
+    "enableTabletUi": true,
+    "feedWidthDp": 620,
+    "enableBorderlessNewPost": true,
+    "enableWideStoriesTray": true
+  },
+  "messengerSidePane": {
+    "enableSidePane": true,
+    "breakpointDp": 840,
+    "widthDp": 360,
+    "defaultExpanded": true,
+    "resizableDragHandle": true
+  },
+  "compactOverlays": {
+    "compactSearch": true,
+    "searchModalWidthDp": 600,
+    "compactComposer": true,
+    "composerModalWidthDp": 600,
+    "flatTeardropSharePopover": true,
+    "sharePopoverWidthDp": 480,
+    "sharePopoverMaxHeightDp": 700,
+    "compactPostViewer": true,
+    "postModalWidthDp": 680
+  },
+  "input": {
+    "hardwareEnterToSend": true,
+    "shiftEnterNewline": true
+  }
+}

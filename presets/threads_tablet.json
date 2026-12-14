@@ -1,0 +1,21 @@
+{
+  "schemaVersion": "2.0.10",
+  "targetApp": "threads",
+  "packageName": "com.instagram.barcelona",
+  "preset": "tablet_optimal",
+  "deviceProfile": "tabs10u",
+  "installMode": "STANDALONE_APK",
+  "forceDynamicDexScan": true,
+  "layout": {
+    "enableTabletUi": true,
+    "sidebarBreakpointDp": 600,
+    "feedWidthDp": 640,
+    "enableCompactSheets": true,
+    "sheetWidthDp": 560
+  },
+  "input": {
+    "hardwareEnterToSend": true,
+    "shiftEnterNewline": true,
+    "composePreImeSupport": true
+  }
+}

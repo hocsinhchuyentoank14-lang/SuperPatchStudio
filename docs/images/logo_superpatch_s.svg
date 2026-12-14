@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 48 48" fill="none">
+  <defs>
+    <clipPath id="rounded_icon">
+      <rect x="0" y="0" width="48" height="48" rx="11" ry="11" />
+    </clipPath>
+    <linearGradient id="obsidian_bg" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#161F33" />
+      <stop offset="55%" stop-color="#0D121D" />
+      <stop offset="100%" stop-color="#090C12" />
+    </linearGradient>
+    <radialGradient id="blue_glow" cx="13" cy="12" r="32" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1877F2" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#1877F2" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="upper_s_arm" x1="10" y1="10" x2="28" y2="32" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1877F2" />
+      <stop offset="55%" stop-color="#3B93FF" />
+      <stop offset="100%" stop-color="#56AEFF" />
+    </linearGradient>
+    <linearGradient id="lower_s_arm" x1="17" y1="18.6" x2="36.5" y2="41.2" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7C3AED" />
+      <stop offset="45%" stop-color="#C026D3" />
+      <stop offset="78%" stop-color="#EC4899" />
+      <stop offset="100%" stop-color="#F43F5E" />
+    </linearGradient>
+  </defs>
+
+  <g clip-path="url(#rounded_icon)">
+    <!-- Obsidian background & subtle top-left radial glow -->
+    <rect x="0" y="0" width="48" height="48" fill="url(#obsidian_bg)" />
+    <rect x="0" y="0" width="48" height="48" fill="url(#blue_glow)" />
+
+    <!-- Subtle inner border -->
+    <rect x="0.6" y="0.6" width="46.8" height="46.8" rx="10.4" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1.2" />
+
+    <!-- Upper Split-Pane S Arm (Electric Blue) -->
+    <path d="M 16.39,9.51 L 28.62,9.51 C 33.79,9.51 37.18,12.62 37.18,16.59 L 31.38,16.59 C 30.88,15.95 29.89,15.67 28.48,15.67 L 16.39,15.67 C 15.13,15.67 14.12,16.68 14.12,17.93 C 14.12,18.53 14.36,19.11 14.79,19.53 L 27.63,32.37 L 18.92,32.37 L 10.44,23.88 C 8.86,22.30 7.97,20.16 7.97,17.93 C 7.97,13.28 11.74,9.51 16.39,9.51 Z"
+          fill="url(#upper_s_arm)" />
+
+    <!-- Lower Split-Pane S Arm (Violet -> Magenta -> Rose) -->
+    <path d="M 28.67,41.50 L 16.44,41.50 C 11.28,41.50 7.88,38.39 7.88,34.42 L 13.68,34.42 C 14.18,35.06 15.17,35.34 16.59,35.34 L 28.67,35.34 C 29.93,35.34 30.94,34.33 30.94,33.08 C 30.94,32.48 30.70,31.90 30.27,31.48 L 17.44,18.64 L 26.14,18.64 L 34.63,27.12 C 36.21,28.70 37.10,30.85 37.10,33.08 C 37.10,37.73 33.33,41.50 28.67,41.50 Z"
+          fill="url(#lower_s_arm)" />
+
+    <!-- 4-Point Spark Accent -->
+    <path d="M 37.39,6.50 C 37.63,8.55 38.07,8.99 40.12,9.22 C 38.07,9.46 37.63,9.90 37.39,11.95 C 37.16,9.90 36.72,9.46 34.67,9.22 C 36.72,8.99 37.16,8.55 37.39,6.50 Z"
+          fill="#FFFFFF" />
+  </g>
+</svg>

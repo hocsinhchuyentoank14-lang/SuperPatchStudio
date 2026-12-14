@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+
+# Android / Gradle / Build outputs
+.gradle/
+build/
+out/
+local.properties
+
+# Android Packages & Keystores
+*.apk
+*.xapk
+*.apks
+*.apkm
+*.aab
+*.idsig
+*.p12
+*.jks
+*.keystore
+
+# IDEs & OS
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db

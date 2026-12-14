@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "2.0.10",
+  "targetApp": "instagram",
+  "packageName": "com.instagram.android",
+  "preset": "tablet_optimal",
+  "deviceProfile": "tabs10u",
+  "installMode": "STANDALONE_APK",
+  "forceDynamicDexScan": true,
+  "largeScreen": {
+    "enableLargeScreenUi": true,
+    "dpiScalePercent": 87,
+    "feedMaxWidthDp": 560,
+    "reelsAndStoriesFraming9x16": true,
+    "exploreGridColumnsLandscape": 5,
+    "exploreGridColumnsPortrait": 4
+  },
+  "directPanel": {
+    "enableDockedChatPanel": true,
+    "defaultCollapsed": false,
+    "widthDp": 360
+  },
+  "input": {
+    "hardwareEnterToSend": true,
+    "shiftEnterNewline": true
+  }
+}
