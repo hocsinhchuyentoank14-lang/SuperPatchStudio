@@ -10,7 +10,7 @@
 
   <p>
     <a href="https://github.com/hocsinhchuyentoank14-lang/SuperPatchStudio/releases/latest">
-      <img src="https://img.shields.io/badge/Phiên_bản-v2.0.11-1877F2?style=flat-square&logo=android&logoColor=white" alt="Version v2.0.11" />
+      <img src="https://img.shields.io/badge/Phiên_bản-v2.0.12-1877F2?style=flat-square&logo=android&logoColor=white" alt="Version v2.0.12" />
     </a>
     <img src="https://img.shields.io/badge/Android-8.0%2B_(API_26%2B)-22C55E?style=flat-square" alt="Android 8.0+" />
     <img src="https://img.shields.io/badge/UI-Kotlin_%2B_Jetpack_Compose-7C3AED?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin + Jetpack Compose" />
@@ -22,7 +22,7 @@
 
   <p>
     <a href="https://github.com/hocsinhchuyentoank14-lang/SuperPatchStudio/releases/latest">
-      <img src="https://img.shields.io/badge/⬇️_TẢI_XUỐNG_APK_v2.0.11_(CHÍNH_THỨC)-1877F2?style=for-the-badge" alt="Download SuperPatch Studio v2.0.11 APK" />
+      <img src="https://img.shields.io/badge/⬇️_TẢI_XUỐNG_APK_v2.0.12_(CHÍNH_THỨC)-1877F2?style=for-the-badge" alt="Download SuperPatch Studio v2.0.12 APK" />
     </a>
   </p>
 
@@ -32,13 +32,13 @@
 
 ---
 
-## ✨ Điểm nổi bật ở bản phát hành v2.0.11
+## ✨ Điểm nổi bật ở bản phát hành v2.0.12
 
 > [!IMPORTANT]
-> **Nâng cấp Triệt để Quét DEX Động Đa Tầng &amp; Cơ chế Chống Vỡ Bản Mới (4 Ứng dụng):**
-> - **Tương thích sâu các bản cập nhật Meta mới nhất (35+ DEX)**: Nâng cấp bộ quét động đa tầng kèm fallback chấm điểm thông minh và chống nhận nhầm (false-positive) khi ứng dụng cập nhật đổi cấu trúc hoặc xoay vòng tham số cấu hình.
-> - **Cơ chế Soft-Degradation an toàn**: Tự động bỏ qua an toàn các hook phụ không còn khớp (kèm cảnh báo rõ ràng) để quá trình patch luôn hoàn tất ổn định trên cả **Facebook**, **Messenger**, **Instagram** và **Threads**.
-> - **Mặc định Quét DEX động &amp; Nhấn `Enter` để gửi tin nhắn đa tầng** trên mọi bàn phím cứng (**Gboard**, **Laban Key**, **Samsung Keyboard**, **ColorOS Keyboard**; **`Shift + Enter`** xuống dòng).
+> **Khắc phục triệt để lỗi patch trên Facebook 590+ (590.1.0.55.111+) &amp; Zero-Null Soft-Degradation:**
+> - **Sửa lỗi dừng ở 40% (`Smali parse failed for MibBridgeImpl`)**: Quét động không phụ thuộc chuỗi bị Redex gộp, bổ sung bộ quét AndroidX độc lập và loại bỏ 100% hardcode bản 589 trên toàn bộ engine 4 ứng dụng.
+> - **Bảo vệ Zero-Null &amp; Soft-Degradation toàn diện**: Từng hàm cầu nối tự hạ cấp an toàn kèm cảnh báo `[WARN]` thay vì làm gián đoạn quá trình patch trên các bản Facebook, Messenger, Instagram, Threads mới hơn.
+> - **Chẩn đoán Console chi tiết + Quét DEX động mặc định &amp; Enter-to-Send đa tầng** trên mọi bàn phím cứng (**Gboard**, **Laban Key**, **Samsung Keyboard**, **ColorOS Keyboard**; **`Shift + Enter`** xuống dòng).
 
 ---
 
@@ -110,19 +110,19 @@ flowchart LR
 
 ---
 
-## 📥 Tải xuống &amp; Hướng dẫn nhanh (v2.0.11)
+## 📥 Tải xuống &amp; Hướng dẫn nhanh (v2.0.12)
 
 ### Bước 1 — Tải file cài đặt chính thức
-Tải trực tiếp **`SuperPatchStudio_v2.0.11.apk`** tại trang phát hành công khai:
+Tải trực tiếp **`SuperPatchStudio_v2.0.12.apk`** tại trang phát hành công khai:
 
-👉 **[GitHub Releases — SuperPatch Studio v2.0.11](https://github.com/hocsinhchuyentoank14-lang/SuperPatchStudio/releases/latest)**
+👉 **[GitHub Releases — SuperPatch Studio v2.0.12](https://github.com/hocsinhchuyentoank14-lang/SuperPatchStudio/releases/latest)**
 
 Kiểm tra toàn vẹn file tải về bằng **SHA-256**:
 
 ```bash
-sha256sum -c SuperPatchStudio_v2.0.11.apk.sha256
+sha256sum -c SuperPatchStudio_v2.0.12.apk.sha256
 # Giá trị chuẩn:
-# 20530afc51e90a5dcbf7f8b8bf34d7e830e8ee80ff2fdcb6c618aac2ef7e4d3b  SuperPatchStudio_v2.0.11.apk
+# 77135fa44850efc03f6b141b8c19ac3db404ab7edb688c52f1ba0c96b96d9ddc  SuperPatchStudio_v2.0.12.apk
 ```
 
 ### Bước 2 — Patch ứng dụng chỉ với 4 thao tác
@@ -145,7 +145,7 @@ SuperPatchStudio/
 ├── docs/
 │   ├── ARCHITECTURE.md                 # Tài liệu kiến trúc tổng quan & nguyên lý
 │   └── images/                         # Bộ ảnh minh họa & logo vector SVG
-├── presets/                            # 4 file cấu hình JSON chuẩn v2.0.11
+├── presets/                            # 4 file cấu hình JSON chuẩn v2.0.12
 │   ├── facebook_tablet_optimal.json
 │   ├── messenger_two_pane.json
 │   ├── instagram_large_screen.json
@@ -169,7 +169,7 @@ Công cụ [`tools/apk_inspector.py`](tools/apk_inspector.py) chạy hoàn toàn
 python3 tools/apk_inspector.py path/to/app_bundle.xapk
 
 # Xuất kết quả JSON phục vụ tự động hóa
-python3 tools/apk_inspector.py --json SuperPatchStudio_v2.0.11.apk
+python3 tools/apk_inspector.py --json SuperPatchStudio_v2.0.12.apk
 
 # Kiểm tra hợp lệ toàn bộ file preset trong thư mục presets/
 python3 tools/apk_inspector.py --validate-presets presets/

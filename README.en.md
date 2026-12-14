@@ -10,7 +10,7 @@
 
   <p>
     <a href="https://github.com/hocsinhchuyentoank14-lang/SuperPatchStudio/releases/latest">
-      <img src="https://img.shields.io/badge/Version-v2.0.11-1877F2?style=flat-square&logo=android&logoColor=white" alt="Version v2.0.11" />
+      <img src="https://img.shields.io/badge/Version-v2.0.12-1877F2?style=flat-square&logo=android&logoColor=white" alt="Version v2.0.12" />
     </a>
     <img src="https://img.shields.io/badge/Android-8.0%2B_(API_26%2B)-22C55E?style=flat-square" alt="Android 8.0+" />
     <img src="https://img.shields.io/badge/UI-Kotlin_%2B_Jetpack_Compose-7C3AED?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin + Jetpack Compose" />
@@ -22,7 +22,7 @@
 
   <p>
     <a href="https://github.com/hocsinhchuyentoank14-lang/SuperPatchStudio/releases/latest">
-      <img src="https://img.shields.io/badge/⬇️_DOWNLOAD_OFFICIAL_v2.0.11_APK-1877F2?style=for-the-badge" alt="Download SuperPatch Studio v2.0.11 APK" />
+      <img src="https://img.shields.io/badge/⬇️_DOWNLOAD_OFFICIAL_v2.0.12_APK-1877F2?style=for-the-badge" alt="Download SuperPatch Studio v2.0.12 APK" />
     </a>
   </p>
 
@@ -32,13 +32,13 @@
 
 ---
 
-## ✨ What's New in v2.0.11
+## ✨ What's New in v2.0.12
 
 > [!IMPORTANT]
-> **Hardened Multi-Tier Dynamic DEX Scanners &amp; Soft-Degradation Resilience (All 4 Apps):**
-> - **Built for Newer 35+ DEX Meta Releases**: Multi-tier scored fallback discovery and stricter false-positive rejection keep patching reliable across version updates and config rotations.
-> - **Graceful Soft-Degradation**: Optional secondary hooks safely skip with clear warnings instead of aborting the entire patch across **Facebook**, **Messenger**, **Instagram**, and **Threads**.
-> - **Dynamic DEX Scanning ON by default &amp; Multi-Layer Hardware Enter-to-Send** across **Gboard**, **Laban Key**, **Samsung Keyboard**, and **ColorOS Keyboard** (**`Shift + Enter`** for newlines).
+> **Facebook 590+ (590.1.0.55.111+) Hardening &amp; Zero-Null Soft-Degradation:**
+> - **Fixed 40% `MibBridgeImpl` Smali parse crash on Facebook 590+**: Dynamic discovery independent of Redex string-pooling, independent AndroidX scanners, and zero hardcoded 589 symbols across all 4 app engines.
+> - **Full Zero-Null Guard &amp; Graceful Soft-Degradation**: Individual bridge methods and optional Side-Sheet hooks safely degrade with clear `[WARN]` logs so patching completes reliably on newer **Facebook**, **Messenger**, **Instagram**, and **Threads** builds.
+> - **Detailed Console Diagnostics + Dynamic DEX Scanning ON by default &amp; Multi-Layer Hardware Enter-to-Send** (**`Shift + Enter`** for newlines).
 
 ---
 
@@ -110,19 +110,19 @@ flowchart LR
 
 ---
 
-## 📥 Download &amp; Quick Start (v2.0.11)
+## 📥 Download &amp; Quick Start (v2.0.12)
 
 ### Step 1 — Download Official Release
-Download **`SuperPatchStudio_v2.0.11.apk`** directly from GitHub Releases:
+Download **`SuperPatchStudio_v2.0.12.apk`** directly from GitHub Releases:
 
-👉 **[GitHub Releases — SuperPatch Studio v2.0.11](https://github.com/hocsinhchuyentoank14-lang/SuperPatchStudio/releases/latest)**
+👉 **[GitHub Releases — SuperPatch Studio v2.0.12](https://github.com/hocsinhchuyentoank14-lang/SuperPatchStudio/releases/latest)**
 
 Verify integrity with **SHA-256**:
 
 ```bash
-sha256sum -c SuperPatchStudio_v2.0.11.apk.sha256
+sha256sum -c SuperPatchStudio_v2.0.12.apk.sha256
 # Expected digest:
-# 20530afc51e90a5dcbf7f8b8bf34d7e830e8ee80ff2fdcb6c618aac2ef7e4d3b  SuperPatchStudio_v2.0.11.apk
+# 77135fa44850efc03f6b141b8c19ac3db404ab7edb688c52f1ba0c96b96d9ddc  SuperPatchStudio_v2.0.12.apk
 ```
 
 ### Step 2 — Patch in 4 Simple Steps
@@ -145,7 +145,7 @@ SuperPatchStudio/
 ├── docs/
 │   ├── ARCHITECTURE.md                 # High-level conceptual architecture & UX specs
 │   └── images/                         # Showcase visuals & SVG vector brand mark
-├── presets/                            # Official v2.0.11 JSON presets for 4 apps
+├── presets/                            # Official v2.0.12 JSON presets for 4 apps
 │   ├── facebook_tablet_optimal.json
 │   ├── messenger_two_pane.json
 │   ├── instagram_large_screen.json
@@ -169,7 +169,7 @@ SuperPatchStudio/
 python3 tools/apk_inspector.py path/to/app_bundle.xapk
 
 # Output JSON for scripts/CI
-python3 tools/apk_inspector.py --json SuperPatchStudio_v2.0.11.apk
+python3 tools/apk_inspector.py --json SuperPatchStudio_v2.0.12.apk
 
 # Validate all preset JSON configs under presets/
 python3 tools/apk_inspector.py --validate-presets presets/
