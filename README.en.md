@@ -10,7 +10,7 @@
 
   <p>
     <a href="https://github.com/hocsinhchuyentoank14-lang/SuperPatchStudio/releases/latest">
-      <img src="https://img.shields.io/badge/Version-v2.0.12-1877F2?style=flat-square&logo=android&logoColor=white" alt="Version v2.0.12" />
+      <img src="https://img.shields.io/badge/Version-v2.0.13-1877F2?style=flat-square&logo=android&logoColor=white" alt="Version v2.0.13" />
     </a>
     <img src="https://img.shields.io/badge/Android-8.0%2B_(API_26%2B)-22C55E?style=flat-square" alt="Android 8.0+" />
     <img src="https://img.shields.io/badge/UI-Kotlin_%2B_Jetpack_Compose-7C3AED?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin + Jetpack Compose" />
@@ -22,7 +22,7 @@
 
   <p>
     <a href="https://github.com/hocsinhchuyentoank14-lang/SuperPatchStudio/releases/latest">
-      <img src="https://img.shields.io/badge/⬇️_DOWNLOAD_OFFICIAL_v2.0.12_APK-1877F2?style=for-the-badge" alt="Download SuperPatch Studio v2.0.12 APK" />
+      <img src="https://img.shields.io/badge/⬇️_DOWNLOAD_OFFICIAL_v2.0.13_APK-1877F2?style=for-the-badge" alt="Download SuperPatch Studio v2.0.13 APK" />
     </a>
   </p>
 
@@ -32,13 +32,13 @@
 
 ---
 
-## ✨ What's New in v2.0.12
+## ✨ What's New in v2.0.13
 
 > [!IMPORTANT]
-> **Facebook 590+ (590.1.0.55.111+) Hardening &amp; Zero-Null Soft-Degradation:**
-> - **Fixed 40% `MibBridgeImpl` Smali parse crash on Facebook 590+**: Dynamic discovery independent of Redex string-pooling, independent AndroidX scanners, and zero hardcoded 589 symbols across all 4 app engines.
-> - **Full Zero-Null Guard &amp; Graceful Soft-Degradation**: Individual bridge methods and optional Side-Sheet hooks safely degrade with clear `[WARN]` logs so patching completes reliably on newer **Facebook**, **Messenger**, **Instagram**, and **Threads** builds.
-> - **Detailed Console Diagnostics + Dynamic DEX Scanning ON by default &amp; Multi-Layer Hardware Enter-to-Send** (**`Shift + Enter`** for newlines).
+> **Facebook 590.1+ High-Register (`v16+`) Fix &amp; Public Zero-Token In-App Auto-Updater:**
+> - **Fixed 54% `Invalid register: v16` Smali assembly error on Facebook 590.1.0.55.111+**: Marshaled all high-register parameter prologues (`p0..p5`) via `move-object/from16` and `invoke-static/range`, making patching resilient on methods with `.registers >= 17`.
+> - **Assembly-Time Soft-Degradation**: Optional DEX patches now validate bytecode assembly in isolation with safe rollback and `[WARN]` logging instead of aborting the build.
+> - **Public Zero-Token Auto-Updater**: Silent startup update checks with a notification badge dot, direct downloads from public **`SuperPatchStudio`** releases with no login or GitHub token required, rate-limit redirect fallback, and automatic **`SHA-256`** integrity verification before install.
 
 ---
 
@@ -110,19 +110,19 @@ flowchart LR
 
 ---
 
-## 📥 Download &amp; Quick Start (v2.0.12)
+## 📥 Download &amp; Quick Start (v2.0.13)
 
 ### Step 1 — Download Official Release
-Download **`SuperPatchStudio_v2.0.12.apk`** directly from GitHub Releases:
+Download **`SuperPatchStudio_v2.0.13.apk`** directly from GitHub Releases:
 
-👉 **[GitHub Releases — SuperPatch Studio v2.0.12](https://github.com/hocsinhchuyentoank14-lang/SuperPatchStudio/releases/latest)**
+👉 **[GitHub Releases — SuperPatch Studio v2.0.13](https://github.com/hocsinhchuyentoank14-lang/SuperPatchStudio/releases/latest)**
 
 Verify integrity with **SHA-256**:
 
 ```bash
-sha256sum -c SuperPatchStudio_v2.0.12.apk.sha256
+sha256sum -c SuperPatchStudio_v2.0.13.apk.sha256
 # Expected digest:
-# 77135fa44850efc03f6b141b8c19ac3db404ab7edb688c52f1ba0c96b96d9ddc  SuperPatchStudio_v2.0.12.apk
+# 1719b2a34e304d30a69010994398245832a3bfe179aa2d654fff51782c6be40f  SuperPatchStudio_v2.0.13.apk
 ```
 
 ### Step 2 — Patch in 4 Simple Steps
@@ -145,7 +145,7 @@ SuperPatchStudio/
 ├── docs/
 │   ├── ARCHITECTURE.md                 # High-level conceptual architecture & UX specs
 │   └── images/                         # Showcase visuals & SVG vector brand mark
-├── presets/                            # Official v2.0.12 JSON presets for 4 apps
+├── presets/                            # Official v2.0.13 JSON presets for 4 apps
 │   ├── facebook_tablet_optimal.json
 │   ├── messenger_two_pane.json
 │   ├── instagram_large_screen.json
@@ -169,7 +169,7 @@ SuperPatchStudio/
 python3 tools/apk_inspector.py path/to/app_bundle.xapk
 
 # Output JSON for scripts/CI
-python3 tools/apk_inspector.py --json SuperPatchStudio_v2.0.12.apk
+python3 tools/apk_inspector.py --json SuperPatchStudio_v2.0.13.apk
 
 # Validate all preset JSON configs under presets/
 python3 tools/apk_inspector.py --validate-presets presets/
