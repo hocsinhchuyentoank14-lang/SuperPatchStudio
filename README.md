@@ -10,7 +10,7 @@
 
   <p>
     <a href="https://github.com/hocsinhchuyentoank14-lang/SuperPatchStudio/releases/latest">
-      <img src="https://img.shields.io/badge/Phiên_bản-v2.0.14-1877F2?style=flat-square&logo=android&logoColor=white" alt="Version v2.0.14" />
+      <img src="https://img.shields.io/badge/Phiên_bản-v2.0.19-1877F2?style=flat-square&logo=android&logoColor=white" alt="Version v2.0.19" />
     </a>
     <img src="https://img.shields.io/badge/Android-8.0%2B_(API_26%2B)-22C55E?style=flat-square" alt="Android 8.0+" />
     <img src="https://img.shields.io/badge/UI-Kotlin_%2B_Jetpack_Compose-7C3AED?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin + Jetpack Compose" />
@@ -22,7 +22,7 @@
 
   <p>
     <a href="https://github.com/hocsinhchuyentoank14-lang/SuperPatchStudio/releases/latest">
-      <img src="https://img.shields.io/badge/⬇️_TẢI_XUỐNG_APK_v2.0.14_(CHÍNH_THỨC)-1877F2?style=for-the-badge" alt="Download SuperPatch Studio v2.0.14 APK" />
+      <img src="https://img.shields.io/badge/⬇️_TẢI_XUỐNG_APK_v2.0.19_(CHÍNH_THỨC)-1877F2?style=for-the-badge" alt="Download SuperPatch Studio v2.0.19 APK" />
     </a>
   </p>
 
@@ -32,13 +32,14 @@
 
 ---
 
-## ✨ Điểm nổi bật ở bản phát hành v2.0.14
+## ✨ Điểm nổi bật ở bản phát hành v2.0.19
 
 > [!IMPORTANT]
-> **Preset mới `Tablet Mini (8–9")` cho OPPO Pad Mini / Legion Y700 &amp; Nguồn tải tinh gọn chỉ giữ APKCombo:**
-> - **Thêm Preset 1 chạm `Tablet Mini (8–9")`**: Tối ưu riêng cho các dòng máy tính bảng nhỏ gọn như **OPPO Pad Mini 8.8" (3:2)**, **Lenovo Legion Y700**, **Galaxy Tab A9** trên cả 4 app — thu gọn sẵn Side-Sheet / Direct thành nút nổi, giữ độ dễ đọc cân bằng (Messenger 2-Pane từ `600dp`, Instagram scale `92%` lưới `4×3`, Facebook Feed `520dp` + Popup gọn) kèm khung **Live Wireframe 3:2**.
-> - **Tinh gọn hộp thoại "Tìm nguồn tải" chỉ còn APKCombo**: Giao diện tập trung với 2 nút nhanh **Bản mới nhất** &amp; **Bản cũ / Chọn ABI (`arm64-v8a`)**, vẫn giữ ô dán link trực tiếp `http(s)` và lịch sử file nguồn đã tải.
-> - **Kế thừa trọn vẹn `v2.0.13`**: Sửa lỗi tràn thanh ghi `v16+` trên **Facebook 590.1+**, hạ cấp mềm cấp độ biên dịch DEX và cơ chế **Tự động cập nhật công khai không cần Token** (xác thực `SHA-256`).
+> **Cài đặt ổn định trên Android 13–16 (Honor MagicOS &amp; OnePlus ColorOS 16), tăng tốc độ Patch đa luồng, ổn định Popup bàn phím ảo &amp; sửa bình luận Video/Reel:**
+> - **Cài đặt tin cậy trên mọi thiết bị Android 13–16**: Mặc định **Trình cài đặt hệ thống (`FileProvider` + `ACTION_VIEW`)** sửa lỗi bấm *"Đang cài đặt..."* tự biến mất trên **Honor Pad / MagicOS**; khắc phục lỗi `Session was abandoned` cho gói Split `.xapk`/`.apks` trên **ColorOS 16 (OnePlus 15)** kèm nút **Gộp sang APK độc lập** 1 chạm; tự **cô lập quyền chia sẻ Meta** giúp cài song song 4 app không xung đột; tự kiểm tra chữ ký &amp; hiện log chẩn đoán lỗi ngay trong bảng tiến trình.
+> - **Tăng tốc độ Patch vượt trội**: Quét &amp; vá DEX song song đa luồng, bộ nhớ đệm `SymbolMapCache` để tái patch tức thì, kết hợp đóng gói raw-ZIP pass-through cực nhanh.
+> - **Popup Facebook mượt mà không nháy bàn phím &amp; chuẩn Video/Reel**: Ổn định 4 popup (**Bình luận/Bài viết**, **Đăng bài**, **Tìm kiếm**, **Chia sẻ**) bằng `WindowInsetsAnimation.Callback` hết giật bàn phím ảo; sửa triệt để khoảng trắng thừa &amp; lớp tối mờ khi mở bình luận trong **Video/Reel** (giữ video sáng 100%, giữ thao tác chạm gốc).
+> - **Kế thừa trọn vẹn Preset `Tablet Mini (8–9")` &amp; Nguồn APKCombo**: Hỗ trợ OPPO Pad Mini 8.8", Legion Y700, phím **`Enter`** gửi tin nhắn, và **Tự động cập nhật công khai không cần Token** (xác thực `SHA-256`).
 
 ---
 
@@ -110,19 +111,19 @@ flowchart LR
 
 ---
 
-## 📥 Tải xuống &amp; Hướng dẫn nhanh (v2.0.14)
+## 📥 Tải xuống &amp; Hướng dẫn nhanh (v2.0.19)
 
 ### Bước 1 — Tải file cài đặt chính thức
-Tải trực tiếp **`SuperPatchStudio_v2.0.14.apk`** tại trang phát hành công khai:
+Tải trực tiếp **`SuperPatchStudio_v2.0.19.apk`** tại trang phát hành công khai:
 
-👉 **[GitHub Releases — SuperPatch Studio v2.0.14](https://github.com/hocsinhchuyentoank14-lang/SuperPatchStudio/releases/latest)**
+👉 **[GitHub Releases — SuperPatch Studio v2.0.19](https://github.com/hocsinhchuyentoank14-lang/SuperPatchStudio/releases/latest)**
 
 Kiểm tra toàn vẹn file tải về bằng **SHA-256**:
 
 ```bash
-sha256sum -c SuperPatchStudio_v2.0.14.apk.sha256
+sha256sum -c SuperPatchStudio_v2.0.19.apk.sha256
 # Giá trị chuẩn:
-# 960274f77d5a44f44670101b6d009a1bf362d07be5568a023b4795d2640c099a  SuperPatchStudio_v2.0.14.apk
+# 724d92572b0198d2d821e838e53d5c7a049a7e933782762208997151aa69e32d  SuperPatchStudio_v2.0.19.apk
 ```
 
 ### Bước 2 — Patch ứng dụng chỉ với 4 thao tác
@@ -145,7 +146,7 @@ SuperPatchStudio/
 ├── docs/
 │   ├── ARCHITECTURE.md                 # Tài liệu kiến trúc tổng quan & nguyên lý
 │   └── images/                         # Bộ ảnh minh họa & logo vector SVG
-├── presets/                            # 4 file cấu hình JSON chuẩn v2.0.14
+├── presets/                            # 4 file cấu hình JSON chuẩn v2.0.19
 │   ├── facebook_tablet_optimal.json
 │   ├── messenger_two_pane.json
 │   ├── instagram_large_screen.json
@@ -169,7 +170,7 @@ Công cụ [`tools/apk_inspector.py`](tools/apk_inspector.py) chạy hoàn toàn
 python3 tools/apk_inspector.py path/to/app_bundle.xapk
 
 # Xuất kết quả JSON phục vụ tự động hóa
-python3 tools/apk_inspector.py --json SuperPatchStudio_v2.0.14.apk
+python3 tools/apk_inspector.py --json SuperPatchStudio_v2.0.19.apk
 
 # Kiểm tra hợp lệ toàn bộ file preset trong thư mục presets/
 python3 tools/apk_inspector.py --validate-presets presets/
