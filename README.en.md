@@ -10,7 +10,7 @@
 
   <p>
     <a href="https://github.com/hocsinhchuyentoank14-lang/SuperPatchStudio/releases/latest">
-      <img src="https://img.shields.io/badge/Version-v2.0.15-1877F2?style=flat-square&logo=android&logoColor=white" alt="Version v2.0.15" />
+      <img src="https://img.shields.io/badge/Version-v2.0.14-1877F2?style=flat-square&logo=android&logoColor=white" alt="Version v2.0.14" />
     </a>
     <img src="https://img.shields.io/badge/Android-8.0%2B_(API_26%2B)-22C55E?style=flat-square" alt="Android 8.0+" />
     <img src="https://img.shields.io/badge/UI-Kotlin_%2B_Jetpack_Compose-7C3AED?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin + Jetpack Compose" />
@@ -22,7 +22,7 @@
 
   <p>
     <a href="https://github.com/hocsinhchuyentoank14-lang/SuperPatchStudio/releases/latest">
-      <img src="https://img.shields.io/badge/⬇️_DOWNLOAD_OFFICIAL_v2.0.15_APK-1877F2?style=for-the-badge" alt="Download SuperPatch Studio v2.0.15 APK" />
+      <img src="https://img.shields.io/badge/⬇️_DOWNLOAD_OFFICIAL_v2.0.14_APK-1877F2?style=for-the-badge" alt="Download SuperPatch Studio v2.0.14 APK" />
     </a>
   </p>
 
@@ -32,14 +32,13 @@
 
 ---
 
-## ✨ What's New in v2.0.15
+## ✨ What's New in v2.0.14
 
 > [!IMPORTANT]
-> **Fixes "Installing..." Dialog Disappearing Silently on Honor Pad (MagicOS) &amp; Strict Android 13–16 OEMs:**
-> - **Dual-Mode Installer (`FileProvider` + `ACTION_VIEW` primary for Standalone APKs &amp; Self-Update)**: Hands single APKs directly to the native OEM installer (Honor MagicOS, Huawei EMUI, Xiaomi HyperOS, ColorOS, One UI) with instant launch and zero session auto-dismiss, while keeping a hardened **`PackageInstaller.Session`** path (stale-session cleanup, Android 14–16 BAL replay, double-tap lock) for multi-split bundles and fallback.
-> - **Pre-Install Signature &amp; Downgrade Conflict Detection + 1-Tap Uninstall**: Checks installed certificate SHA-256 before launching the installer; if Play Store/OEM Facebook is present, shows a clear in-sheet warning with **Uninstall Original First** (`ACTION_DELETE`) and auto-updates on return.
-> - **In-Sheet Install Diagnostics &amp; Recovery Controls**: All install status and `STATUS_FAILURE_*` codes (`CONFLICT` with Honor **App Twin** tip, `ABORTED`, `BLOCKED`, `INCOMPATIBLE`, `STORAGE`) now render directly inside `ProgressModalSheet` (never obscured behind it), plus **Open App** on completion and forced uncompressed `resources.arsc` (`STORED`, 4-byte aligned) in the repack engine.
-> - **Builds on `v2.0.14` &amp; `v2.0.13`**: Includes **`Mini Tablet (8–9")`** preset, streamlined **APKCombo** source finder, Facebook 590.1+ `v16+` fix, and **Public Zero-Token Auto-Updater**.
+> **New `Mini Tablet (8–9")` Preset (OPPO Pad Mini / Legion Y700) &amp; Focused APKCombo-Only Source Finder:**
+> - **New 1-Tap `Mini Tablet (8–9")` Preset**: Tailored across all 4 Meta apps for compact 8–9 inch tablets like **OPPO Pad Mini 8.8" (3:2)**, **Lenovo Legion Y700**, and **Galaxy Tab A9** — collapsed floating Side-Sheet/Direct pills by default, balanced readable density (Messenger 2-Pane from `600dp`, Instagram `92%` scale `4×3` grid, Facebook `520dp` feed + compact modals), plus a **3:2 Live Wireframe Preview**.
+> - **Streamlined APKCombo-Only Source Finder**: Focused **APKCombo** card with quick **Latest Build** and **Old Versions / ABI (`arm64-v8a`)** shortcuts, direct `http(s)` URL download, and recent downloads history.
+> - **Builds on `v2.0.13`**: Includes the Facebook 590.1+ `v16+` register fix, assembly-time soft-degradation, and **Public Zero-Token Auto-Updater** with automatic `SHA-256` verification.
 
 ---
 
@@ -111,19 +110,19 @@ flowchart LR
 
 ---
 
-## 📥 Download &amp; Quick Start (v2.0.15)
+## 📥 Download &amp; Quick Start (v2.0.14)
 
 ### Step 1 — Download Official Release
-Download **`SuperPatchStudio_v2.0.15.apk`** directly from GitHub Releases:
+Download **`SuperPatchStudio_v2.0.14.apk`** directly from GitHub Releases:
 
-👉 **[GitHub Releases — SuperPatch Studio v2.0.15](https://github.com/hocsinhchuyentoank14-lang/SuperPatchStudio/releases/latest)**
+👉 **[GitHub Releases — SuperPatch Studio v2.0.14](https://github.com/hocsinhchuyentoank14-lang/SuperPatchStudio/releases/latest)**
 
 Verify integrity with **SHA-256**:
 
 ```bash
-sha256sum -c SuperPatchStudio_v2.0.15.apk.sha256
+sha256sum -c SuperPatchStudio_v2.0.14.apk.sha256
 # Expected digest:
-# 540c00418c266e015ac6c6c2ab39a4c5e2536beb47503f18ffc298d18a936dd9  SuperPatchStudio_v2.0.15.apk
+# 960274f77d5a44f44670101b6d009a1bf362d07be5568a023b4795d2640c099a  SuperPatchStudio_v2.0.14.apk
 ```
 
 ### Step 2 — Patch in 4 Simple Steps
@@ -146,7 +145,7 @@ SuperPatchStudio/
 ├── docs/
 │   ├── ARCHITECTURE.md                 # High-level conceptual architecture & UX specs
 │   └── images/                         # Showcase visuals & SVG vector brand mark
-├── presets/                            # Official v2.0.15 JSON presets for 4 apps
+├── presets/                            # Official v2.0.14 JSON presets for 4 apps
 │   ├── facebook_tablet_optimal.json
 │   ├── messenger_two_pane.json
 │   ├── instagram_large_screen.json
@@ -170,7 +169,7 @@ SuperPatchStudio/
 python3 tools/apk_inspector.py path/to/app_bundle.xapk
 
 # Output JSON for scripts/CI
-python3 tools/apk_inspector.py --json SuperPatchStudio_v2.0.15.apk
+python3 tools/apk_inspector.py --json SuperPatchStudio_v2.0.14.apk
 
 # Validate all preset JSON configs under presets/
 python3 tools/apk_inspector.py --validate-presets presets/
