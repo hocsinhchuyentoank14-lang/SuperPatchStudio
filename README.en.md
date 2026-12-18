@@ -10,7 +10,7 @@
 
   <p>
     <a href="https://github.com/hocsinhchuyentoank14-lang/SuperPatchStudio/releases/latest">
-      <img src="https://img.shields.io/badge/Version-v2.0.19-1877F2?style=flat-square&logo=android&logoColor=white" alt="Version v2.0.19" />
+      <img src="https://img.shields.io/badge/Version-v2.0.28-1877F2?style=flat-square&logo=android&logoColor=white" alt="Version v2.0.28" />
     </a>
     <img src="https://img.shields.io/badge/Android-8.0%2B_(API_26%2B)-22C55E?style=flat-square" alt="Android 8.0+" />
     <img src="https://img.shields.io/badge/UI-Kotlin_%2B_Jetpack_Compose-7C3AED?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin + Jetpack Compose" />
@@ -22,7 +22,7 @@
 
   <p>
     <a href="https://github.com/hocsinhchuyentoank14-lang/SuperPatchStudio/releases/latest">
-      <img src="https://img.shields.io/badge/⬇️_DOWNLOAD_OFFICIAL_v2.0.19_APK-1877F2?style=for-the-badge" alt="Download SuperPatch Studio v2.0.19 APK" />
+      <img src="https://img.shields.io/badge/⬇️_DOWNLOAD_OFFICIAL_v2.0.28_APK-1877F2?style=for-the-badge" alt="Download SuperPatch Studio v2.0.28 APK" />
     </a>
   </p>
 
@@ -32,14 +32,14 @@
 
 ---
 
-## ✨ What's New in v2.0.19
+## ✨ What's New in v2.0.28
 
 > [!IMPORTANT]
-> **Android 13–16 Install Reliability (Honor MagicOS &amp; OnePlus ColorOS 16), Multi-Threaded Patch Speedup, IME-Stable Popups &amp; Video/Reel Comments Fix:**
-> - **Rock-Solid Installs on Android 13–16**: Defaults to the native **System Installer (`FileProvider` + `ACTION_VIEW`)** to fix the disappearing *"Installing..."* dialog on **Honor Pad / MagicOS**; fixes Split `.xapk`/`.apks` `Session was abandoned` aborts on **OnePlus 15 (ColorOS 16)** with a **1-Tap Merge to Standalone APK** recovery option; isolates **Meta shared permissions** so modded apps install cleanly side by side; and surfaces pre-install signature checks + live error diagnostics directly in the sheet.
-> - **Much Faster Patch Engine**: Multi-threaded dynamic DEX scanning &amp; patching, `SymbolMapCache` instant re-patching, and raw-ZIP pass-through repacking.
-> - **Flicker-Free Keyboard Popups &amp; Clean Video/Reel Comments**: Stabilizes all 4 Facebook popups (**Comments/Post**, **Composer**, **Search**, **Share**) with `WindowInsetsAnimation.Callback` to eliminate IME flicker loops; removes the blank white block &amp; dark scrim over Video/Reel comments while keeping the video 100% bright and touch-responsive.
-> - **Builds on `Tablet Mini (8–9")` &amp; APKCombo Finder**: Ready for OPPO Pad Mini 8.8" &amp; Legion Y700, hardware **`Enter` to Send**, and **Public Zero-Token Auto-Updater** (`SHA-256` verified).
+> **Layout Store, Custom Panel &amp; Icon Shapes, OS-Synced Enhanced Dark Mode &amp; Universal Comments / Messenger Side-Sheet Color Sync:**
+> - **Layout Store (1-Tap Theme Gallery)**: Ships **8 curated layout &amp; color packs** with high-res previews (*Obsidian Nebula Pro, Midnight Cyan Studio, Emerald Forest Zen, Warm Paper Reading, Velvet Rose Fold, Espresso Amber Mini, Frost Blue Classic, Graphite Monochrome Flat*), supporting **1-Tap Apply / Patch &amp; Install** and custom saved themes.
+> - **Custom Panel Shapes &amp; Chrome Icon Styling**: Customize **Messenger Side-Sheet** geometry (*Docked*, *Floating Island*, *Glass Rim*, *Sharp*), resize handle styles (*Pill Handle*, *Floating FAB*, *Flat Edge*), popup corner radii, and 4 chrome icon styles (**Native**, **Circle**, **Pill Glow**, **Rounded Square**) with live wireframe preview.
+> - **OS-Synced Enhanced Dark Mode &amp; Universal Litho Surface Color Sync**: Seamlessly synchronizes background &amp; card tones across the **Feed**, **Messenger Side-Sheet** (zero black/gray scroll flicker), **all Litho comment rows**, the **"Most relevant ▾"** ordering header, and every dialog/bottom sheet in both Dark and custom Light themes (such as *Warm Paper*).
+> - **Background Patch Sheet Recovery &amp; Full v2.0.19 Foundation**: Re-open active patching progress sheets anytime; retains rock-solid Android 13–16 installs (Honor MagicOS / ColorOS 16), multi-threaded DEX patching, hardware **`Enter` to Send**, and **Public Zero-Token Auto-Updater** (`SHA-256` verified).
 
 ---
 
@@ -111,25 +111,25 @@ flowchart LR
 
 ---
 
-## 📥 Download &amp; Quick Start (v2.0.19)
+## 📥 Download &amp; Quick Start (v2.0.28)
 
 ### Step 1 — Download Official Release
-Download **`SuperPatchStudio_v2.0.19.apk`** directly from GitHub Releases:
+Download **`SuperPatchStudio_v2.0.28.apk`** directly from GitHub Releases:
 
-👉 **[GitHub Releases — SuperPatch Studio v2.0.19](https://github.com/hocsinhchuyentoank14-lang/SuperPatchStudio/releases/latest)**
+👉 **[GitHub Releases — SuperPatch Studio v2.0.28](https://github.com/hocsinhchuyentoank14-lang/SuperPatchStudio/releases/latest)**
 
 Verify integrity with **SHA-256**:
 
 ```bash
-sha256sum -c SuperPatchStudio_v2.0.19.apk.sha256
+sha256sum -c SuperPatchStudio_v2.0.28.apk.sha256
 # Expected digest:
-# 724d92572b0198d2d821e838e53d5c7a049a7e933782762208997151aa69e32d  SuperPatchStudio_v2.0.19.apk
+# dbcad86740d0fe18d3efbaa1b6cfb14904d613d7d2b2e1df5e2e296b510b49cc  SuperPatchStudio_v2.0.28.apk
 ```
 
 ### Step 2 — Patch in 4 Simple Steps
 1. Install and launch **SuperPatch Studio** (Android 8.0+ / API 26+).
 2. Pick your target app (**Facebook**, **Messenger**, **Instagram**, or **Threads**), and select either the **Installed App** or a local **`.apk` / `.xapk` / `.apks`** bundle (`arm64-v8a` or `Universal` recommended).
-3. Choose a **1-Tap Preset** (**Tablet Optimal**, **Mini Tablet (8–9")**, **Compact Flat**, or **Z Fold**) and fine-tune sliders while watching **Live Wireframe Preview**.
+3. Choose a **1-Tap Preset** (**Tablet Optimal**, **Mini Tablet (8–9")**, **Compact Flat**, or **Z Fold**) or pick a curated theme from **Layout Store**, and fine-tune sliders while watching **Live Wireframe Preview**.
 4. Tap **START PATCHING**, then choose **Install Now** (or **Root Mount** on rooted devices).
 
 ---
@@ -146,7 +146,7 @@ SuperPatchStudio/
 ├── docs/
 │   ├── ARCHITECTURE.md                 # High-level conceptual architecture & UX specs
 │   └── images/                         # Showcase visuals & SVG vector brand mark
-├── presets/                            # Official v2.0.19 JSON presets for 4 apps
+├── presets/                            # Official v2.0.28 JSON presets for 4 apps
 │   ├── facebook_tablet_optimal.json
 │   ├── messenger_two_pane.json
 │   ├── instagram_large_screen.json
@@ -170,7 +170,7 @@ SuperPatchStudio/
 python3 tools/apk_inspector.py path/to/app_bundle.xapk
 
 # Output JSON for scripts/CI
-python3 tools/apk_inspector.py --json SuperPatchStudio_v2.0.19.apk
+python3 tools/apk_inspector.py --json SuperPatchStudio_v2.0.28.apk
 
 # Validate all preset JSON configs under presets/
 python3 tools/apk_inspector.py --validate-presets presets/
