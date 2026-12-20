@@ -26,6 +26,15 @@
     </a>
   </p>
 
+  <p>
+    <a href="https://superpatchstudio.pages.dev">
+      <img src="https://img.shields.io/badge/🌐_Trang_chủ-superpatchstudio.pages.dev-D93829?style=for-the-badge" alt="Trang chủ chính thức SuperPatch Studio" />
+    </a>
+    <a href="https://sieucapsoft.pages.dev">
+      <img src="https://img.shields.io/badge/Hệ_sinh_thái-Siêu_Cấp_Soft-EAB308?style=for-the-badge" alt="Siêu Cấp Soft" />
+    </a>
+  </p>
+
   <br />
   <img src="docs/images/hero_banner.jpg" width="100%" alt="SuperPatch Studio — 4 Meta Apps Tablet Experience Banner" />
 </div>
